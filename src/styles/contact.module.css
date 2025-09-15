@@ -1,0 +1,43 @@
+.Container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.Container h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #1976d2;
+  font-weight: bold;
+}
+
+.Container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.Container li {
+  font-size: 18px;
+  margin: 15px 0;
+  padding: 10px;
+  background: #f5f7fa;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.Container a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.Container a:hover {
+  text-decoration: underline;
+}

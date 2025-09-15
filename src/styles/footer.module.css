@@ -1,0 +1,107 @@
+footer {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #212121;
+  color: white;
+  padding: 40px 0px;
+  width: 100%;
+}
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  border-bottom: 1px solid rgb(139, 139, 139);
+  padding-bottom: 20px;
+}
+
+.column {
+  flex: 1;
+  min-width: 150px;
+  margin-bottom: 20px;
+}
+
+.column h4 {
+  color: #8b8b8b;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.column a {
+  display: block;
+  color: white;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+.address {
+  font-size: 14px;
+  line-height: 1.6;
+  color: white;
+}
+
+.largecolumn {
+  flex: 1;
+  border-left: 1px solid rgb(139, 139, 139);
+  padding-left: 30px;
+  min-width: 150px;
+  margin-bottom: 20px;
+}
+
+.largecolumn h4 {
+  color: #8b8b8b;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.social i {
+  margin-right: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.bottombar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #bbb;
+}
+
+.links {
+  display: flex;
+  gap: 110px;
+}
+
+.links a {
+  color: #ffeb3b93;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.payments img {
+  height: 25px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.text {
+  color: white;
+}
+
+.site {
+  color: white;
+  margin-left: -150px;
+}
+
+.call span {
+  color: blue;
+}
