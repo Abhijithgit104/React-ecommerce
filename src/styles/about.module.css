@@ -1,0 +1,49 @@
+.aboutContainer {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.aboutContainer h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1976d2;
+}
+
+.aboutContainer h2 {
+  font-size: 24px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.aboutContainer p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.aboutContainer ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.aboutContainer li {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.aboutContainer a {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.aboutContainer a:hover {
+  text-decoration: underline;
+}
