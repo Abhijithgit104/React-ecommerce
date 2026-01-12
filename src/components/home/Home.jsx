@@ -1,8 +1,6 @@
 import logo from "../../assets/logo.svg";
 import userIcon from "../../assets/user-interface.png";
 import cartIcon from "../../assets/shopping-cart.png";
-// import shopIcon from "../assets/shop.svg";
-import dotsIcon from "../../assets/dots.png";
 import Minutes from "../../assets/minutes.webp";
 import HomeIcon from "../../assets/home.webp";
 import Mobiles from "../../assets/mobile.webp";
@@ -16,7 +14,6 @@ import Carousal1 from "../../assets/flight-deals.webp";
 import Carousal2 from "../../assets/carousal2.webp";
 import Carousal3 from "../../assets/carousal3.webp"
 import styles from "../../styles/home.module.css"
-import { Carousel } from 'react-bootstrap';
 import { NavLink } from "react-router-dom";
 import Offer from "../offers/Offers";
 import Footer from "../footer/Footer";
